@@ -395,3 +395,4 @@ DOMAIN-SUFFIX,datadog.pool.ntp.org
 DOMAIN-SUFFIX,siftscience.com
 DOMAIN-SUFFIX,huggingface.co
 DOMAIN,cas-bridge.xethub.hf.co
+DOMAIN-SUFFIX,sgupd.com,extended-matching
