@@ -40,6 +40,8 @@ DOMAIN-SUFFIX,textrapp.com
 DOMAIN-SUFFIX,youtu.be
 DOMAIN-SUFFIX,podbean.com
 DOMAIN-SUFFIX,c.gle
+DOMAIN-SUFFIX,snapchat.com
+
 
 DOMAIN-SUFFIX,telephony.goog,Proxy,extended-matching
 IP-CIDR,74.125.39.0/24,Proxy,no-resolve
