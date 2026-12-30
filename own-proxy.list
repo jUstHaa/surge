@@ -250,3 +250,10 @@ DOMAIN-SUFFIX,calibre-ebook.com
 PROCESS-NAME,/Applications/Kiwix.app/Contents/MacOS/Kiwix
 PROCESS-NAME,"/Applications/Comet.app/Contents/Frameworks/Comet Framework.framework/Versions/*/Helpers/Comet Helper.app/Contents/MacOS/Comet Helper"
 DOMAIN-SUFFIX,serif.com
+DOMAIN-SUFFIX,turns.goog,extended-matching
+DOMAIN-SUFFIX,up.audio
+DOMAIN-SUFFIX,pstatic.net
+DOMAIN-SUFFIX,rayjump.com
+DOMAIN-SUFFIX,ground.news
+DOMAIN-SUFFIX,pressreader.com
+DOMAIN-SUFFIX,prcdn.co
