@@ -22,6 +22,7 @@ DOMAIN-SUFFIX,apple.news
 
 
 ## 自定义 需要代理的
+DOMAIN-SUFFIX,x.com
 DOMAIN-SUFFIX,rsms.me
 DOMAIN-SUFFIX,hkhl.hk
 DOMAIN-SUFFIX,zoom.us
