@@ -2,19 +2,19 @@ USER-AGENT,MicroMessenger Client*
 USER-AGENT,WeChat*
 
 DOMAIN-SUFFIX,cn
-DOMAIN-KEYWORD,-cn
+## DOMAIN-KEYWORD,-cn
 DOMAIN-SUFFIX,126.com
 DOMAIN-SUFFIX,126.net
 DOMAIN-SUFFIX,127.net
 DOMAIN-SUFFIX,163.com
 DOMAIN-SUFFIX,360buyimg.com
-DOMAIN-SUFFIX,36kr.com
-DOMAIN-SUFFIX,acfun.tv
+## DOMAIN-SUFFIX,36kr.com
+## DOMAIN-SUFFIX,acfun.tv
 DOMAIN-SUFFIX,air-matters.com
 DOMAIN-SUFFIX,aixifan.com
-DOMAIN-KEYWORD,alicdn
-DOMAIN-KEYWORD,alipay
-DOMAIN-KEYWORD,aliyun
+## DOMAIN-KEYWORD,alicdn
+## DOMAIN-KEYWORD,alipay
+## DOMAIN-KEYWORD,aliyun
 DOMAIN-KEYWORD,taobao
 DOMAIN-SUFFIX,amap.com
 DOMAIN-SUFFIX,autonavi.com
@@ -29,7 +29,7 @@ DOMAIN-SUFFIX,cnbeta.com
 DOMAIN-SUFFIX,cnbetacdn.com
 DOMAIN-SUFFIX,cootekservice.com
 DOMAIN-SUFFIX,csdn.net
-DOMAIN-SUFFIX,ctrip.com
+## DOMAIN-SUFFIX,ctrip.com
 DOMAIN-SUFFIX,dgtle.com
 DOMAIN-SUFFIX,dianping.com
 DOMAIN-SUFFIX,douban.com
@@ -57,21 +57,21 @@ DOMAIN-SUFFIX,le.com
 DOMAIN-SUFFIX,lecloud.com
 DOMAIN-SUFFIX,lemicp.com
 DOMAIN-SUFFIX,licdn.com
-DOMAIN-SUFFIX,linkedin.com
+## DOMAIN-SUFFIX,linkedin.com
 DOMAIN-SUFFIX,luoo.net
 DOMAIN-SUFFIX,meituan.com
 DOMAIN-SUFFIX,meituan.net
-DOMAIN-SUFFIX,mi.com
+## DOMAIN-SUFFIX,mi.com
 DOMAIN-SUFFIX,miaopai.com
-DOMAIN-SUFFIX,microsoft.com
-DOMAIN-SUFFIX,microsoftonline.com
+## DOMAIN-SUFFIX,microsoft.com
+## DOMAIN-SUFFIX,microsoftonline.com
 DOMAIN-SUFFIX,miui.com
 DOMAIN-SUFFIX,miwifi.com
 DOMAIN-SUFFIX,mob.com
 DOMAIN-SUFFIX,netease.com
-DOMAIN-SUFFIX,office.com
-DOMAIN-KEYWORD,officecdn
-DOMAIN-SUFFIX,office365.com
+## DOMAIN-SUFFIX,office.com
+## DOMAIN-KEYWORD,officecdn
+## DOMAIN-SUFFIX,office365.com
 DOMAIN-SUFFIX,oschina.net
 DOMAIN-SUFFIX,ppsimg.com
 DOMAIN-SUFFIX,pstatp.com
@@ -100,21 +100,21 @@ DOMAIN-SUFFIX,soku.com
 DOMAIN-SUFFIX,speedtest.net
 DOMAIN-SUFFIX,sspai.com
 DOMAIN-SUFFIX,suning.com
-DOMAIN-SUFFIX,taobao.com
-DOMAIN-SUFFIX,tencent.com
-DOMAIN-SUFFIX,tenpay.com
+## DOMAIN-SUFFIX,taobao.com
+## DOMAIN-SUFFIX,tencent.com
+## DOMAIN-SUFFIX,tenpay.com
 DOMAIN-SUFFIX,tianyancha.com
-DOMAIN-KEYWORD,.tmall.com
+## DOMAIN-KEYWORD,.tmall.com
 DOMAIN-SUFFIX,tudou.com
 DOMAIN-SUFFIX,umetrip.com
 DOMAIN-SUFFIX,upaiyun.com
 DOMAIN-SUFFIX,upyun.com
 DOMAIN-SUFFIX,veryzhun.com
-DOMAIN-SUFFIX,weather.com
+## DOMAIN-SUFFIX,weather.com
 DOMAIN-SUFFIX,weibo.com
-DOMAIN-SUFFIX,xiami.com
-DOMAIN-SUFFIX,xiami.net
-DOMAIN-SUFFIX,xiaomicp.com
+## DOMAIN-SUFFIX,xiami.com
+## DOMAIN-SUFFIX,xiami.net
+## DOMAIN-SUFFIX,xiaomicp.com
 DOMAIN-SUFFIX,ximalaya.com
 DOMAIN-SUFFIX,xmcdn.com
 DOMAIN-SUFFIX,xunlei.com
