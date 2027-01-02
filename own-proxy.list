@@ -220,19 +220,13 @@ DOMAIN-SUFFIX,digitalocean.com
 DOMAIN-SUFFIX,winnie.cloud
 DOMAIN-SUFFIX,bandwagonhost.com
 DOMAIN,firefox.settings.services.mozilla.com
-PROCESS-NAME,/Applications/Raycast.app/Contents/MacOS/Raycast
 DOMAIN-SUFFIX,ghcr.io
 DOMAIN,news-edge.apple.com
 DOMAIN,api.ipify.org
 DOMAIN,amp-api.books.apple.com
 DOMAIN-SUFFIX,admaster.cc
-PROCESS-NAME,/Applications/ChatWise.app/Contents/MacOS/chatwise
-PROCESS-NAME,"/Applications/Cherry Studio.app/Contents/Frameworks/Cherry Studio Helper.app/Contents/MacOS/Cherry Studio Helper"
-PROCESS-NAME,/Applications/Witsy.app/Contents/MacOS/Witsy
 DOMAIN-SUFFIX,flashtalking.com
 DOMAIN-SUFFIX,calibre-ebook.com
-PROCESS-NAME,/Applications/Kiwix.app/Contents/MacOS/Kiwix
-PROCESS-NAME,"/Applications/Comet.app/Contents/Frameworks/Comet Framework.framework/Versions/*/Helpers/Comet Helper.app/Contents/MacOS/Comet Helper"
 DOMAIN-SUFFIX,serif.com
 DOMAIN-SUFFIX,turns.goog,extended-matching
 DOMAIN-SUFFIX,up.audio
